@@ -1,0 +1,8 @@
+.idea/
+target/
+dist/
+plugins/*.jar
+plugin-example/build/
+freestyle-plugin/build/
+agent-plugin/build/
+agent-api.json
